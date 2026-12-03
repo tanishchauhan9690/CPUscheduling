@@ -1,3 +1,49 @@
-# First Come First Serve (FCFS)
-## Description 
-FCFS is CPU algorithm in which the process that arrives first gets the CPU first.
+# CPU Scheduling Algorithms
+
+## About
+This repository contains CPU Scheduling Algorithms implemented using C language.
+
+The purpose of this project is to understand how an Operating System manages CPU execution among different processes.
+
+## Algorithms
+
+### 1. First Come First Serve (FCFS)
+
+FCFS is a CPU scheduling algorithm in which the process that arrives first gets the CPU first.
+
+**File:** `FCFS.c`
+
+### 2. Shortest Job First (SJF)
+
+SJF is a CPU scheduling algorithm in which the process with the shortest burst time is executed first.
+
+**File:** `SJF.c`
+
+## Technologies Used
+
+- C Programming Language
+- GCC Compiler
+- Visual Studio Code
+- Git and GitHub
+
+## How to Compile and Run
+
+**FCFS:**
+```bash
+gcc FCFS.c -o FCFS
+```
+```powershell
+.\FCFS.exe
+```
+
+**SJF:**
+```bash
+gcc SJF.c -o SJF
+```
+```powershell
+.\SJF.exe
+```
+
+## Author
+
+Tanish 
