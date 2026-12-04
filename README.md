@@ -50,6 +50,14 @@ gcc SJF.c -o SJF
 .\SJF.exe
 ```
 
+**SRTF:**
+```bash
+gcc SRTF.c -o SJF
+```
+```powershell
+.\SRTF.exe
+```
+
 ## Author
 
 Tanish 
