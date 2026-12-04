@@ -19,6 +19,12 @@ SJF is a CPU scheduling algorithm in which the process with the shortest burst t
 
 **File:** `SJF.c`
 
+### 3. Shortest Remaining Time First (SRTF)
+
+SRTF is the preemptive version of SJF. The process with the shortest remaining burst time gets the CPU.
+
+**File:** `SRTF.c`
+
 ## Technologies Used
 
 - C Programming Language
